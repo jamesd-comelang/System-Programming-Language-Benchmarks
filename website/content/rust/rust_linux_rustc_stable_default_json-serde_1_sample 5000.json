@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "rust",
   "os": "linux",
   "compiler": "rustc",
@@ -7,28 +7,28 @@
   "test": "json-serde",
   "code": "1.rs",
   "input": "sample 5000",
-  "timeMS": 91.1719,
-  "timeStdDevMS": 1.1502966110240087,
-  "memBytes": 70705152,
-  "cpuTimeMS": 76.6666,
-  "cpuTimeUserMS": 56.6666,
-  "cpuTimeKernelMS": 20.0,
+  "timeMS": 100.5792,
+  "timeStdDevMS": 1.6103678927499843,
+  "memBytes": 70721536,
+  "cpuTimeMS": 86.6666,
+  "cpuTimeUserMS": 60.0,
+  "cpuTimeKernelMS": 26.6666,
   "ioReadChars": 11042,
   "ioWriteChars": 66,
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
   "ioSyscalls": 19,
-  "githubRunId": "43483395745",
+  "githubRunId": "46650744630",
   "buildLog": {
-    "compilerVersion": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
-    "start": "2026-11-13T18:36:47.6042228+00:00",
-    "finished": "2026-11-13T18:36:51.3555816+00:00",
-    "durationMs": 3751
+    "compilerVersion": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "start": "2026-12-01T13:00:15.3587629+00:00",
+    "finished": "2026-12-01T13:00:19.9605549+00:00",
+    "durationMs": 4601
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:45.3082213+00:00",
-    "finished": "2026-11-13T18:44:45.4622757+00:00",
-    "durationMs": 154
+    "start": "2026-12-01T13:08:02.5556836+00:00",
+    "finished": "2026-12-01T13:08:02.7131417+00:00",
+    "durationMs": 157
   }
 }

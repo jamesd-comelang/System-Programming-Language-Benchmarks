@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "zig",
   "os": "linux",
   "compiler": "zig",
@@ -7,9 +7,9 @@
   "test": "nbody",
   "code": "1.zig",
   "input": "500000",
-  "timeMS": 27.8392,
-  "timeStdDevMS": 0.3751663142305491,
-  "memBytes": 1945600,
+  "timeMS": 29.2782,
+  "timeStdDevMS": 1.3139143515972913,
+  "memBytes": 1941504,
   "cpuTimeMS": 20.0,
   "cpuTimeUserMS": 20.0,
   "cpuTimeKernelMS": 0.0,
@@ -18,17 +18,17 @@
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
   "ioSyscalls": 10,
-  "githubRunId": "43483395745",
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "0.17.1",
-    "start": "2026-11-13T18:39:18.9765406+00:00",
-    "finished": "2026-11-13T18:39:34.9895106+00:00",
-    "durationMs": 16012
+    "start": "2026-12-01T12:59:44.8605596+00:00",
+    "finished": "2026-12-01T12:59:55.512957+00:00",
+    "durationMs": 10652
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:48.3277083+00:00",
-    "finished": "2026-11-13T18:44:48.3315707+00:00",
+    "start": "2026-12-01T13:08:04.3318336+00:00",
+    "finished": "2026-12-01T13:08:04.3357583+00:00",
     "durationMs": 3
   }
 }

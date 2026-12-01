@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "c",
   "os": "linux",
   "compiler": "zigcc",
@@ -7,9 +7,9 @@
   "test": "mandelbrot",
   "code": "1-ffi.c",
   "input": "1000",
-  "timeMS": 18.9955,
-  "timeStdDevMS": 0.2170855668471147,
-  "memBytes": 3350528,
+  "timeMS": 15.517,
+  "timeStdDevMS": 0.2061752733315364,
+  "memBytes": 3284992,
   "cpuTimeMS": 10.0,
   "cpuTimeUserMS": 10.0,
   "cpuTimeKernelMS": 0.0,
@@ -18,17 +18,17 @@
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
   "ioSyscalls": 11,
-  "githubRunId": "43483395745",
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "0.17.1",
-    "start": "2026-11-13T18:32:23.8150755+00:00",
-    "finished": "2026-11-13T18:32:27.6996923+00:00",
-    "durationMs": 3884
+    "start": "2026-12-01T12:55:03.5288882+00:00",
+    "finished": "2026-12-01T12:55:06.6438413+00:00",
+    "durationMs": 3114
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:19.4602042+00:00",
-    "finished": "2026-11-13T18:44:19.470905+00:00",
-    "durationMs": 10
+    "start": "2026-12-01T13:07:38.3547514+00:00",
+    "finished": "2026-12-01T13:07:38.3644448+00:00",
+    "durationMs": 9
   }
 }

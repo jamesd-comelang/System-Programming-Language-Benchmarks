@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "go",
   "os": "linux",
   "compiler": "tinygo",
@@ -7,28 +7,28 @@
   "test": "spectral-norm",
   "code": "1.go",
   "input": "8000",
-  "timeMS": 0.0,
-  "timeStdDevMS": 0.0,
-  "memBytes": 667648,
-  "cpuTimeMS": 4990.0,
-  "cpuTimeUserMS": 4990.0,
+  "timeMS": 4896.4141,
+  "timeStdDevMS": 9.041978436160642,
+  "memBytes": 663552,
+  "cpuTimeMS": 4886.6666,
+  "cpuTimeUserMS": 4886.6666,
   "cpuTimeKernelMS": 0.0,
   "ioReadChars": 704,
   "ioWriteChars": 0,
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
   "ioSyscalls": 2,
-  "githubRunId": "43483395745",
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "tinygo version 0.44.0 linux/amd64 (using go version go1.27.3 and LLVM version 22.1.4)",
-    "start": "2026-11-13T18:43:03.4274545+00:00",
-    "finished": "2026-11-13T18:43:23.7447283+00:00",
-    "durationMs": 20317
+    "start": "2026-12-01T13:06:12.3852501+00:00",
+    "finished": "2026-12-01T13:06:33.5192693+00:00",
+    "durationMs": 21134
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:44.2743349+00:00",
-    "finished": "2026-11-13T18:44:44.2778578+00:00",
+    "start": "2026-12-01T13:08:01.649013+00:00",
+    "finished": "2026-12-01T13:08:01.6520445+00:00",
     "durationMs": 3
   }
 }

@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "go",
   "os": "linux",
   "compiler": "go",
@@ -7,28 +7,28 @@
   "test": "http-server",
   "code": "1-http2.go",
   "input": "500",
-  "timeMS": 30.9888,
-  "timeStdDevMS": 0.7830919315976437,
-  "memBytes": 25001984,
-  "cpuTimeMS": 80.0,
-  "cpuTimeUserMS": 60.0,
-  "cpuTimeKernelMS": 20.0,
-  "ioReadChars": 78381,
-  "ioWriteChars": 64563,
+  "timeMS": 30.0657,
+  "timeStdDevMS": 0.8284159522848412,
+  "memBytes": 25948160,
+  "cpuTimeMS": 66.6666,
+  "cpuTimeUserMS": 43.3333,
+  "cpuTimeKernelMS": 23.3333,
+  "ioReadChars": 79434,
+  "ioWriteChars": 65301,
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
-  "ioSyscalls": 1324,
-  "githubRunId": "43483395745",
+  "ioSyscalls": 1364,
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "go version go1.26.11 linux/amd64",
-    "start": "2026-11-13T18:32:44.5742206+00:00",
-    "finished": "2026-11-13T18:32:57.2811226+00:00",
-    "durationMs": 12706
+    "start": "2026-12-01T12:55:47.657844+00:00",
+    "finished": "2026-12-01T12:56:00.3910598+00:00",
+    "durationMs": 12733
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:38.4214212+00:00",
-    "finished": "2026-11-13T18:44:38.4375448+00:00",
-    "durationMs": 16
+    "start": "2026-12-01T13:07:56.9775906+00:00",
+    "finished": "2026-12-01T13:07:56.9946425+00:00",
+    "durationMs": 17
   }
 }

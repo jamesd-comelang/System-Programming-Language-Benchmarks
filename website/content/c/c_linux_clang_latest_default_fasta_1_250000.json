@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "c",
   "os": "linux",
   "compiler": "clang",
@@ -7,28 +7,28 @@
   "test": "fasta",
   "code": "1.c",
   "input": "250000",
-  "timeMS": 30.9311,
-  "timeStdDevMS": 1.0294154133940945,
-  "memBytes": 2412544,
-  "cpuTimeMS": 23.3333,
-  "cpuTimeUserMS": 23.3333,
+  "timeMS": 25.0039,
+  "timeStdDevMS": 0.276609008048062,
+  "memBytes": 2224128,
+  "cpuTimeMS": 20.0,
+  "cpuTimeUserMS": 20.0,
   "cpuTimeKernelMS": 0.0,
   "ioReadChars": 6704,
-  "ioWriteChars": 2529339,
+  "ioWriteChars": 2479445,
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
-  "ioSyscalls": 631,
-  "githubRunId": "43483395745",
+  "ioSyscalls": 618,
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "Ubuntu clang version 14.0.0-1ubuntu1.1\nTarget: x86_64-pc-linux-gnu\nThread model: posix\nInstalledDir: /usr/bin",
-    "start": "2026-11-13T18:32:29.0850302+00:00",
-    "finished": "2026-11-13T18:32:29.2487555+00:00",
-    "durationMs": 163
+    "start": "2026-12-01T12:55:07.8009832+00:00",
+    "finished": "2026-12-01T12:55:07.9509735+00:00",
+    "durationMs": 149
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:19.7830018+00:00",
-    "finished": "2026-11-13T18:44:19.7858896+00:00",
-    "durationMs": 2
+    "start": "2026-12-01T13:07:38.5875171+00:00",
+    "finished": "2026-12-01T13:07:38.5905946+00:00",
+    "durationMs": 3
   }
 }

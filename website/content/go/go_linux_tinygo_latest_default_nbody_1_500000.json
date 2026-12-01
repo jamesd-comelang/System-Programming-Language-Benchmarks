@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "go",
   "os": "linux",
   "compiler": "tinygo",
@@ -7,8 +7,8 @@
   "test": "nbody",
   "code": "1.go",
   "input": "500000",
-  "timeMS": 31.3503,
-  "timeStdDevMS": 0.861779498092951,
+  "timeMS": 31.2569,
+  "timeStdDevMS": 0.9753424492624774,
   "memBytes": 417792,
   "cpuTimeMS": 20.0,
   "cpuTimeUserMS": 20.0,
@@ -18,17 +18,17 @@
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
   "ioSyscalls": 3,
-  "githubRunId": "43483395745",
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "tinygo version 0.44.0 linux/amd64 (using go version go1.27.3 and LLVM version 22.1.4)",
-    "start": "2026-11-13T18:40:39.93178+00:00",
-    "finished": "2026-11-13T18:41:00.3567483+00:00",
-    "durationMs": 20424
+    "start": "2026-12-01T13:03:44.5688953+00:00",
+    "finished": "2026-12-01T13:04:05.7950289+00:00",
+    "durationMs": 21226
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:41.6045153+00:00",
-    "finished": "2026-11-13T18:44:41.607641+00:00",
+    "start": "2026-12-01T13:07:59.5834849+00:00",
+    "finished": "2026-12-01T13:07:59.5868157+00:00",
     "durationMs": 3
   }
 }

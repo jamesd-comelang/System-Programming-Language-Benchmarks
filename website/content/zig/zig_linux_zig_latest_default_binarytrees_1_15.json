@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "zig",
   "os": "linux",
   "compiler": "zig",
@@ -7,28 +7,28 @@
   "test": "binarytrees",
   "code": "1.zig",
   "input": "15",
-  "timeMS": 128.3665,
-  "timeStdDevMS": 1.7856785526329533,
-  "memBytes": 8286208,
-  "cpuTimeMS": 120.0,
-  "cpuTimeUserMS": 120.0,
+  "timeMS": 112.3803,
+  "timeStdDevMS": 2.528184639222376,
+  "memBytes": 8273920,
+  "cpuTimeMS": 100.0,
+  "cpuTimeUserMS": 100.0,
   "cpuTimeKernelMS": 0.0,
   "ioReadChars": 4152,
-  "ioWriteChars": 316,
+  "ioWriteChars": 211,
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
   "ioSyscalls": 11,
-  "githubRunId": "43483395745",
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "0.17.1",
-    "start": "2026-11-13T18:32:00.1848082+00:00",
-    "finished": "2026-11-13T18:34:02.925543+00:00",
-    "durationMs": 122740
+    "start": "2026-12-01T12:54:33.6105246+00:00",
+    "finished": "2026-12-01T12:56:00.79507+00:00",
+    "durationMs": 87184
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:46.4267972+00:00",
-    "finished": "2026-11-13T18:44:46.4326347+00:00",
+    "start": "2026-12-01T13:08:03.2867416+00:00",
+    "finished": "2026-12-01T13:08:03.2920162+00:00",
     "durationMs": 5
   }
 }

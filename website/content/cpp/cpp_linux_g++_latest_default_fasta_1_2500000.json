@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "cpp",
   "os": "linux",
   "compiler": "g++",
@@ -7,28 +7,28 @@
   "test": "fasta",
   "code": "1.cpp",
   "input": "2500000",
-  "timeMS": 327.3814,
-  "timeStdDevMS": 2.7076024104978065,
-  "memBytes": 26923008,
-  "cpuTimeMS": 313.3333,
-  "cpuTimeUserMS": 310.0,
+  "timeMS": 256.6139,
+  "timeStdDevMS": 0.4978365494818655,
+  "memBytes": 26890240,
+  "cpuTimeMS": 243.3333,
+  "cpuTimeUserMS": 240.0,
   "cpuTimeKernelMS": 3.3333,
   "ioReadChars": 5096,
   "ioWriteChars": 16943787,
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
   "ioSyscalls": 12,
-  "githubRunId": "43483395745",
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
-    "start": "2026-11-13T18:32:34.9686449+00:00",
-    "finished": "2026-11-13T18:32:35.369578+00:00",
-    "durationMs": 400
+    "start": "2026-12-01T12:55:16.3270224+00:00",
+    "finished": "2026-12-01T12:55:16.7302868+00:00",
+    "durationMs": 403
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:35.6836595+00:00",
-    "finished": "2026-11-13T18:44:35.6863223+00:00",
+    "start": "2026-12-01T13:07:54.9491979+00:00",
+    "finished": "2026-12-01T13:07:54.9516079+00:00",
     "durationMs": 2
   }
 }

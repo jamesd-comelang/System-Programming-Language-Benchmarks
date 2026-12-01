@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "zig",
   "os": "linux",
   "compiler": "zig",
@@ -7,28 +7,28 @@
   "test": "fannkuch-redux",
   "code": "1.zig",
   "input": "11",
-  "timeMS": 3028.8013,
-  "timeStdDevMS": 9.54983883127493,
-  "memBytes": 1921024,
-  "cpuTimeMS": 3019.9999,
-  "cpuTimeUserMS": 3019.9999,
+  "timeMS": 2473.7385,
+  "timeStdDevMS": 10.125843587573277,
+  "memBytes": 1916928,
+  "cpuTimeMS": 2466.6666,
+  "cpuTimeUserMS": 2466.6666,
   "cpuTimeKernelMS": 0.0,
   "ioReadChars": 4152,
   "ioWriteChars": 0,
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
   "ioSyscalls": 10,
-  "githubRunId": "43483395745",
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "0.17.1",
-    "start": "2026-11-13T18:35:11.6509832+00:00",
-    "finished": "2026-11-13T18:35:28.0854708+00:00",
-    "durationMs": 16434
+    "start": "2026-12-01T12:56:49.8996877+00:00",
+    "finished": "2026-12-01T12:57:01.6491446+00:00",
+    "durationMs": 11749
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:46.4622248+00:00",
-    "finished": "2026-11-13T18:44:46.7155738+00:00",
-    "durationMs": 253
+    "start": "2026-12-01T13:08:03.3086451+00:00",
+    "finished": "2026-12-01T13:08:03.5190343+00:00",
+    "durationMs": 210
   }
 }

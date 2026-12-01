@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "cpp",
   "os": "linux",
   "compiler": "g++",
@@ -7,9 +7,9 @@
   "test": "secp256k1",
   "code": "0-ffi.cpp",
   "input": "500",
-  "timeMS": 17.2256,
-  "timeStdDevMS": 1.3796101526639097,
-  "memBytes": 1626112,
+  "timeMS": 16.3335,
+  "timeStdDevMS": 0.2643605555549704,
+  "memBytes": 1585152,
   "cpuTimeMS": 10.0,
   "cpuTimeUserMS": 10.0,
   "cpuTimeKernelMS": 0.0,
@@ -18,17 +18,17 @@
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
   "ioSyscalls": 10,
-  "githubRunId": "43483395745",
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
-    "start": "2026-11-13T18:32:59.1311013+00:00",
-    "finished": "2026-11-13T18:33:03.0456424+00:00",
-    "durationMs": 3914
+    "start": "2026-12-01T12:55:40.4818165+00:00",
+    "finished": "2026-12-01T12:55:44.4189922+00:00",
+    "durationMs": 3937
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:38.2028137+00:00",
-    "finished": "2026-11-13T18:44:38.2060486+00:00",
+    "start": "2026-12-01T13:07:56.6938846+00:00",
+    "finished": "2026-12-01T13:07:56.6971909+00:00",
     "durationMs": 3
   }
 }

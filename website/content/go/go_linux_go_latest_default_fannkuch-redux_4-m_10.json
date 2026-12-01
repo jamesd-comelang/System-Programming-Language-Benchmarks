@@ -1,5 +1,5 @@
 {
-  "cpuInfo": "[x86_64][4 cores] INTEL(R) XEON(R) PLATINUM 8573C (Model 207)",
+  "cpuInfo": "[x86_64][4 cores] AMD EPYC 9V74 80-Core Processor (Model 17)",
   "lang": "go",
   "os": "linux",
   "compiler": "go",
@@ -7,28 +7,28 @@
   "test": "fannkuch-redux",
   "code": "4-m.go",
   "input": "10",
-  "timeMS": 74.0579,
-  "timeStdDevMS": 0.9209672035420201,
+  "timeMS": 50.6203,
+  "timeStdDevMS": 0.5159676378740602,
   "memBytes": 2523136,
-  "cpuTimeMS": 250.0,
-  "cpuTimeUserMS": 250.0,
+  "cpuTimeMS": 160.0,
+  "cpuTimeUserMS": 160.0,
   "cpuTimeKernelMS": 0.0,
-  "ioReadChars": 3728,
+  "ioReadChars": 3736,
   "ioWriteChars": 0,
   "ioReadBytes": 0,
   "ioWriteBytes": 0,
   "ioSyscalls": 7,
-  "githubRunId": "43483395745",
+  "githubRunId": "46650744630",
   "buildLog": {
     "compilerVersion": "go version go1.26.11 linux/amd64",
-    "start": "2026-11-13T18:32:19.2577354+00:00",
-    "finished": "2026-11-13T18:32:24.5850057+00:00",
-    "durationMs": 5327
+    "start": "2026-12-01T12:55:22.1814615+00:00",
+    "finished": "2026-12-01T12:55:26.9644673+00:00",
+    "durationMs": 4783
   },
   "testLog": {
     "runtimeVersion": null,
-    "start": "2026-11-13T18:44:38.3252416+00:00",
-    "finished": "2026-11-13T18:44:38.3991277+00:00",
-    "durationMs": 73
+    "start": "2026-12-01T13:07:56.901389+00:00",
+    "finished": "2026-12-01T13:07:56.9535133+00:00",
+    "durationMs": 52
   }
 }
